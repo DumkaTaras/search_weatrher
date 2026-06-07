@@ -1,0 +1,282 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+    --primary-color: #FFB36C;
+    --secondary-color: #FFB36C;
+    --text-color: #000000;
+    --background-color: #FFFFFF;
+    --button-padding: 10px 15px;
+}
+
+.Profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: auto;
+    cursor: pointer;
+}
+
+.Profile p {
+    font-size: 14px;
+    font-weight: 500;
+    font-family: "Montserrat Alternates", sans-serif;
+}
+
+#profile {
+    width: 40px;
+    border-radius: 50%;
+}
+
+.Header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    position: relative;
+}
+
+.Header .logotype {
+    padding-left: 100px;
+}
+
+.Header ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    margin-left: -400px;
+}
+
+.Header ul a {
+    font-family: "Montserrat Alternates", sans-serif;
+    text-decoration: none;
+    color: black;
+}
+
+.sign-up {
+    display: flex;
+    gap: 20px;
+    padding-right: 100px;
+    align-items: center;
+}
+
+.mobile-menu-button {
+    display: none;
+    align-items: center;
+    gap: 10px;
+    background: transparent;
+    border: 1px solid #000;
+    border-radius: 10px;
+    padding: 10px 14px;
+    cursor: pointer;
+    font-family: "Montserrat Alternates", sans-serif;
+}
+
+.mobile-menu-button .burger {
+    display: inline-block;
+    width: 20px;
+    height: 2px;
+    background: #000;
+    position: relative;
+}
+
+.mobile-menu-button .burger::before,
+.mobile-menu-button .burger::after {
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 2px;
+    background: #000;
+    left: 0;
+}
+
+.mobile-menu-button .burger::before {
+    top: -6px;
+}
+
+.mobile-menu-button .burger::after {
+    top: 6px;
+}
+
+.mobile-menu-panel {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #fff;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    padding: 20px;
+    gap: 20px;
+    z-index: 20;
+}
+
+.mobile-menu-panel.open {
+    display: flex;
+    flex-direction: column;
+}
+
+.mobile-menu-panel ul {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.mobile-menu-panel ul a {
+    font-family: "Montserrat Alternates", sans-serif;
+    font-size: 16px;
+    color: black;
+    text-decoration: none;
+}
+
+.mobile-sign-profile {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+@media (max-width: 480px) {
+    .Header {
+        padding: 10px 15px;
+    }
+
+    .Header .logotype {
+        padding-left: 0;
+    }
+
+    .Header ul,
+    .sign-up {
+        display: none;
+    }
+
+    .mobile-menu-button {
+        display: flex;
+    }
+
+    .mobile-menu-panel {
+        position: absolute;
+        top: 100%;
+        left: 0;
+    }
+}
+
+button {
+    font-family: "Montserrat Alternates", sans-serif;
+    padding: var(--button-padding);
+    border: none;
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.Login_modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.Login_modal .modal-content {
+    background-color: white;
+    padding: 30px 50px 30px 50px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.Login_modal form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.Login_modal form div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.Login_modal input {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 100%;
+    max-width: 500px;
+}
+
+.Save-data {
+    padding: var(--button-padding);
+    text-align: center;
+}
+
+.Profile-board {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: var(--background-color);
+    width: 300px;
+    position: absolute;
+    top: 60px;
+    right: 100px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.Profile-board img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+
+.Profile-board p,
+.Profile-board h3,
+.Profile-board h4 {
+    font-family: "Montserrat Alternates", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.container {
+    margin: 50px 100px;
+    padding: 50px 80px;
+    background-color: #00000009;
+    background-size: cover;
+    border-radius: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 50px;
+}
+
+.container .card {
+    padding: 30px 80px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    background-color: #00000019;
+}
+
+.container .card p {
+    font-family: "Montserrat Alternates", sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.container .card h3 {
+    font-family: "Montserrat Alternates", sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+}

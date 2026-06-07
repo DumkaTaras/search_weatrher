@@ -1,0 +1,194 @@
+footer {
+    background-color: #FFB36C;
+    padding: 20px 50px;
+}
+
+.footer {
+    margin: 0;
+    scroll-behavior: none;
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    color: #000000;
+    font-family: "Montserrat Alternates", sans-serif;
+}
+
+.footer .logo img {
+    width: 80px;
+    height: 50px;
+}
+
+.footer .adress p {
+    font-size: 14px;
+    font-weight: 500;
+    width: 100px;
+}
+
+.footer .contacts {
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+}
+
+.footer .contacts p {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.footer .contacts ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.footer .contacts li {
+    margin-bottom: 5px;
+}
+
+.footer .contacts li img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+@media (max-width: 1400px) {
+    .weekly_forecast>.list>li{
+        gap:300px
+    }
+}
+
+@media (max-width: 1200px) {
+    .Header ul {
+        gap: 20px;
+        padding-left: 300px;
+    }
+
+    .weekly_forecast>.list>li{
+        gap:200px
+    }
+}
+
+@media (max-width: 1000px) {
+    .weekly_forecast>.list>li{
+        gap:100px
+    }
+}
+@media (max-width: 768px) {
+    .Header ul{
+        margin-left: -310px;
+        flex-direction: column;
+    }
+
+    .moreInfo>.container{
+        align-items: center;
+        justify-content: center;
+    }
+    .card{
+        padding: 10px !important;
+    }
+    .weekly_forecast>.list>li{
+        gap:40px
+    }
+}
+
+@media (max-width:620px) {
+    .hourly{
+        width: 100%;
+        height:auto;
+        margin-left: 0px;
+    }
+    .weekly_forecast>.list>li{
+        flex-direction: column;
+        gap: 10px;
+        .img{
+            flex-direction: column;
+        }
+    }
+}
+@media (max-width:500px) {
+    .searchBar>input{
+        width: 180px;
+    }
+    .logotype{
+        margin-left: -100px;
+    }
+    .moreInfo>.container{
+        margin: 100px !important;
+        background-color: white !important;
+    }
+
+    .just_info{
+        margin-left: 100px !important;
+        flex-direction: column;
+        gap:20px;
+        padding: 0px !important;
+        .line{
+            width: 300px !important;
+            height: 1px !important;
+        }
+
+        p{
+            padding: 0px 20px !important;
+        }
+    }
+    
+    *{
+        box-sizing: border-box;
+     margin: 0;
+     padding: 0;
+     -ms-overflow-style: none;
+  scrollbar-width: none;
+    }
+
+}
+
+@media (max-width: 480px) {
+    .weekly_forecast{
+        background-color: rgb(255, 255, 255);
+    }
+    .logotype{
+        margin-left: 0px;
+    }
+    footer {
+        padding: 20px 15px;
+    }
+
+    .footer {
+        gap: 15px;
+    }
+
+    .Header {
+        padding: 12px;
+    }
+
+    .Header .sign-up {
+        gap: 10px;
+    }
+
+    .Profile-board {
+        top: 70px;
+        right: 10px;
+        left: 10px;
+        width: auto;
+    }
+
+    .searchBar {
+        width: 100%;
+        max-width: 250px;
+    }
+
+    .searchBar input {
+        font-size: 16px;
+        width: calc(100% - 68px);
+    }
+
+    .nature-background .nature {
+        display: none;
+    }
+
+    .searching_Background h1 {
+        font-size: 24px;
+    }
+    
+}

@@ -1,0 +1,72 @@
+/* Slideshow styles for `Nature` component — reduced spacing to prevent overflow */
+.nature {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  perspective: none;
+  height: auto;
+  max-width: 100%;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.nature li {
+  width: 210px;
+  height: 160px;
+  flex: 0 0 auto;
+  margin: 0 -12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 0;
+  transition: transform 320ms cubic-bezier(.2,.9,.3,1),
+              opacity 220ms ease, box-shadow 220ms ease;
+  cursor: pointer;
+  position: relative;
+  box-shadow: 0 10px 24px rgba(10,20,30,0.16);
+  background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(0,0,0,0.06));
+}
+
+.nature img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 320ms ease;
+}
+
+/* positioning states for 5 horizontally aligned slides */
+.far-left  { transform: scale(0.82); opacity: 0.55; z-index: 10; }
+.near-left { transform: scale(0.94); opacity: 0.8; z-index: 18; }
+.active    { transform: scale(1.15); opacity: 1; z-index: 30; }
+.near-right{ transform: scale(0.94); opacity: 0.8; z-index: 18; }
+.far-right { transform: scale(0.82); opacity: 0.55; z-index: 10; }
+
+/* visual emphasis on active */
+.active { box-shadow: 0 16px 36px rgba(10,20,30,0.24); }
+.active img { transform: scale(1.03); }
+
+/* hover hints */
+.nature li:not(.active):hover { transform: translateY(-4px) scale(0.96); opacity: 0.9; }
+
+/* responsive adjustments */
+@media (max-width: 900px) {
+  .nature { height: auto; gap: 0; padding: 0; margin: 0; }
+  .nature li { width: 155px; height: 120px; margin: 0 -10px; }
+}
+
+@media (max-width: 700px) {
+  .nature { height: auto; gap: 0; padding: 0; margin: 0; }
+  .nature li { width: 130px; height: 100px; margin: 0 -8px; }
+}
+
+@media (max-width: 520px) {
+  .nature { height: auto; gap: 0; padding: 0; margin: 0; }
+  .nature li { width: 110px; height: 85px; margin: 0 -6px; }
+}
+
